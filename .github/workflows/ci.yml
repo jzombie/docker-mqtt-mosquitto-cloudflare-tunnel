@@ -19,10 +19,11 @@ jobs:
       - name: Set up Docker Compose
         run: |
           sudo apt-get update
-          sudo apt-get install -y docker-compose
+          sudo apt-get install -y docker-compose-v2
+          docker compose version
 
       - name: Start Mosquitto service using Docker Compose
-        run: docker-compose up -d mosquitto
+        run: docker compose up -d mosquitto
 
       - name: Wait for Mosquitto to be healthy
         run: |
@@ -39,4 +40,4 @@ jobs:
           exit 1
 
       - name: Stop Mosquitto service using Docker Compose
-        run: docker-compose down
+        run: docker compose down
