@@ -2,14 +2,17 @@
 
 ![CI](https://github.com/jzombie/docker-mqtt-mosquitto-cloudflare-tunnel/actions/workflows/ci.yml/badge.svg)
 
+> [!NOTE]
+> _This repository has not been actively updated in a while. Instructions, screenshots, and dependencies (including Eclipse Mosquitto, Docker, and Cloudflare Tunnel) may be out of date—verify current docs before deploying._
 
-**Note:** For examples of customization, another branch is available, which:
-
-- Restricts wildcard searches across users (in a naive fashion where the first level of a topic is the username, with protections provided by an [ACL file](https://github.com/jzombie/docker-mqtt-mosquitto-cloudflare-tunnel/blob/protected-no-wildcard/mosquitto/aclfile))
-- Encrypts retained messages using [gocryptfs](https://nuetzlich.net/gocryptfs/)
-- Auto-saves retained messages after every message
-
-You can find it here: [protected-no-wildcard branch](https://github.com/jzombie/docker-mqtt-mosquitto-cloudflare-tunnel/tree/protected-no-wildcard) or view the [diff](https://github.com/jzombie/docker-mqtt-mosquitto-cloudflare-tunnel/compare/main...protected-no-wildcard) instead.
+> [!TIP]
+> For examples of customization, another branch is available...
+>
+> - Restricts wildcard searches across users (in a naive fashion where the first level of a topic is the username, with protections provided by an [ACL file](https://github.com/jzombie/docker-mqtt-mosquitto-cloudflare-tunnel/blob/protected-no-wildcard/mosquitto/aclfile))
+> - Encrypts retained messages using [gocryptfs](https://nuetzlich.net/gocryptfs/)
+> - Auto-saves retained messages after every message
+>
+> You can find it here: [protected-no-wildcard branch](https://github.com/jzombie/docker-mqtt-mosquitto-cloudflare-tunnel/tree/protected-no-wildcard) or view the [diff](https://github.com/jzombie/docker-mqtt-mosquitto-cloudflare-tunnel/compare/main...protected-no-wildcard) instead.
 
 ---
 
