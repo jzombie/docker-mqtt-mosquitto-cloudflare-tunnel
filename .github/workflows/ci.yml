@@ -16,11 +16,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v2
 
-      - name: Set up Docker Compose
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y docker-compose-v2
-          docker compose version
+      - name: Verify Docker Compose
+        run: docker compose version
 
       - name: Start Mosquitto service using Docker Compose
         run: docker compose up -d mosquitto
